@@ -1,0 +1,6 @@
+users.csv
+orders.csv
+spark-warehouse/
+metastore_db/
+derby.log
+__pycache__/
