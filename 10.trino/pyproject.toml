@@ -1,0 +1,9 @@
+[project]
+name = "lab-trino"
+version = "0.1.0"
+description = "Lab 10 - Trino gold layer"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "trino>=0.333",
+]
